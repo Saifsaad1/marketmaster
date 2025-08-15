@@ -1,0 +1,43 @@
+.navbar-container ul li a{
+    font-weight: 600;
+    font-size: 18px;
+}
+.showcase-info h1{
+    font-size: 80px;
+    margin: 0 0 15px 30px;
+
+   
+}
+.showcase-btns{
+    margin: 40px;
+}
+.showcase .btn{
+    font-size: 20px;
+    font-weight: 600;
+    padding: 16px 22px;
+    background-color: transparent;
+   
+    border-radius: 2px;
+
+}
+.contact-btn{
+    border: 3px solid #000;
+    transition: all 0.5s ;
+}
+.btn-make{
+    margin-right: 10px;
+    color: #000;
+    transition: all .3s ease-in;
+
+    border: 3px solid #f46aa5;
+}
+.about-text h2{
+    font-size: 40px;
+}
+.about-text p{
+    font-size: 17.5px;
+    width: 75%;
+}
+.work-team-container h4{
+    font-size: 50px;
+}
